@@ -1,0 +1,404 @@
+{
+  "appgroup_id": "6942d0ea4492c52ff0521c50",
+  "appgroup_name": "Yoga Kursverwaltung",
+  "apps": {
+    "kurse": {
+      "app_id": "6942d0b7343e979eb3d183c2",
+      "name": "Kurse",
+      "controls": {
+        "kursname": {
+          "identifier": "kursname",
+          "label": "Kursname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "yoga_stil": {
+          "identifier": "yoga_stil",
+          "label": "Yoga-Stil",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "kursleiter_vorname": {
+          "identifier": "kursleiter_vorname",
+          "label": "Kursleiter Vorname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "kursleiter_nachname": {
+          "identifier": "kursleiter_nachname",
+          "label": "Kursleiter Nachname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "wochentag": {
+          "identifier": "wochentag",
+          "label": "Wochentag",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "description": "One selected option of multiple available options (or `null`).\n\nThe available options are defined in the `lookup_data` attribute of this control's LivingApp.\n\nThe field value will be the key in this `lookup_data` attribute or `null`.",
+          "lookup_data": {
+            "dienstag": "Dienstag",
+            "mittwoch": "Mittwoch",
+            "donnerstag": "Donnerstag",
+            "freitag": "Freitag",
+            "samstag": "Samstag",
+            "sonntag": "Sonntag",
+            "montag": "Montag"
+          }
+        },
+        "startzeit": {
+          "identifier": "startzeit",
+          "label": "Startzeit",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "dauer_minuten": {
+          "identifier": "dauer_minuten",
+          "label": "Dauer (Minuten)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "description": "A decimal number value (or `null`).",
+          "precision": null
+        },
+        "startdatum": {
+          "identifier": "startdatum",
+          "label": "Kursbeginn",
+          "type": "date",
+          "subtype": "date",
+          "fulltype": "date/date",
+          "description": "A calendar date consisting of year, month and day. (Or `null`/`None`)\n\nThe field value will be a string in the format `<YYYY>-<MM>-<DD>` or `null`.\n\nFor example: `1642-12-25`."
+        },
+        "enddatum": {
+          "identifier": "enddatum",
+          "label": "Kursende",
+          "type": "date",
+          "subtype": "date",
+          "fulltype": "date/date",
+          "description": "A calendar date consisting of year, month and day. (Or `null`/`None`)\n\nThe field value will be a string in the format `<YYYY>-<MM>-<DD>` or `null`.\n\nFor example: `1642-12-25`."
+        },
+        "max_teilnehmer": {
+          "identifier": "max_teilnehmer",
+          "label": "Maximale Teilnehmerzahl",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "description": "A decimal number value (or `null`).",
+          "precision": null
+        },
+        "kursbeschreibung": {
+          "identifier": "kursbeschreibung",
+          "label": "Kursbeschreibung",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`)."
+        }
+      }
+    },
+    "teilnehmer": {
+      "app_id": "6942d0be6f60060626ee88ed",
+      "name": "Teilnehmer",
+      "controls": {
+        "vorname": {
+          "identifier": "vorname",
+          "label": "Vorname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "nachname": {
+          "identifier": "nachname",
+          "label": "Nachname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "geburtsdatum": {
+          "identifier": "geburtsdatum",
+          "label": "Geburtsdatum",
+          "type": "date",
+          "subtype": "date",
+          "fulltype": "date/date",
+          "description": "A calendar date consisting of year, month and day. (Or `null`/`None`)\n\nThe field value will be a string in the format `<YYYY>-<MM>-<DD>` or `null`.\n\nFor example: `1642-12-25`."
+        },
+        "email": {
+          "identifier": "email",
+          "label": "E-Mail",
+          "type": "string",
+          "subtype": "email",
+          "fulltype": "string/email",
+          "description": "A valid email address (or `null`)."
+        },
+        "telefon": {
+          "identifier": "telefon",
+          "label": "Telefonnummer",
+          "type": "string",
+          "subtype": "tel",
+          "fulltype": "string/tel",
+          "description": "A valid telephone number. Might include country prefix and should include area code (or `null`)."
+        },
+        "strasse": {
+          "identifier": "strasse",
+          "label": "Stra\u00dfe",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "hausnummer": {
+          "identifier": "hausnummer",
+          "label": "Hausnummer",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "postleitzahl": {
+          "identifier": "postleitzahl",
+          "label": "Postleitzahl",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "stadt": {
+          "identifier": "stadt",
+          "label": "Stadt",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "notfallkontakt_name": {
+          "identifier": "notfallkontakt_name",
+          "label": "Notfallkontakt Name",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "notfallkontakt_telefon": {
+          "identifier": "notfallkontakt_telefon",
+          "label": "Notfallkontakt Telefon",
+          "type": "string",
+          "subtype": "tel",
+          "fulltype": "string/tel",
+          "description": "A valid telephone number. Might include country prefix and should include area code (or `null`)."
+        },
+        "gesundheitshinweise": {
+          "identifier": "gesundheitshinweise",
+          "label": "Gesundheitshinweise / Einschr\u00e4nkungen",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`)."
+        }
+      }
+    },
+    "kursanmeldungen": {
+      "app_id": "6942d0bf6ae42444a68288c6",
+      "name": "Kursanmeldungen",
+      "controls": {
+        "kurs": {
+          "identifier": "kurs",
+          "label": "Kurs",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "description": "A reference to another LivingApp record from a target lookup app (or `null`).\n\nThe field value will be a valid record URL in the form `https://<hostname>/rest/apps/<app-id>/records/<record-id>` or `null`.",
+          "lookup_app": "https://my.living-apps.de/rest/apps/6942d0b7343e979eb3d183c2"
+        },
+        "teilnehmer": {
+          "identifier": "teilnehmer",
+          "label": "Teilnehmer",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "description": "A reference to another LivingApp record from a target lookup app (or `null`).\n\nThe field value will be a valid record URL in the form `https://<hostname>/rest/apps/<app-id>/records/<record-id>` or `null`.",
+          "lookup_app": "https://my.living-apps.de/rest/apps/6942d0be6f60060626ee88ed"
+        },
+        "anmeldedatum": {
+          "identifier": "anmeldedatum",
+          "label": "Anmeldedatum",
+          "type": "date",
+          "subtype": "date",
+          "fulltype": "date/date",
+          "description": "A calendar date consisting of year, month and day. (Or `null`/`None`)\n\nThe field value will be a string in the format `<YYYY>-<MM>-<DD>` or `null`.\n\nFor example: `1642-12-25`."
+        },
+        "zahlungsstatus": {
+          "identifier": "zahlungsstatus",
+          "label": "Zahlungsstatus",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "description": "One selected option of multiple available options (or `null`).\n\nThe available options are defined in the `lookup_data` attribute of this control's LivingApp.\n\nThe field value will be the key in this `lookup_data` attribute or `null`.",
+          "lookup_data": {
+            "offen": "Offen",
+            "bezahlt": "Bezahlt",
+            "teilweise_bezahlt": "Teilweise bezahlt",
+            "storniert": "Storniert"
+          }
+        },
+        "zahlungsmethode": {
+          "identifier": "zahlungsmethode",
+          "label": "Zahlungsmethode",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "description": "One selected option of multiple available options (or `null`).\n\nThe available options are defined in the `lookup_data` attribute of this control's LivingApp.\n\nThe field value will be the key in this `lookup_data` attribute or `null`.",
+          "lookup_data": {
+            "bar": "Bar",
+            "ueberweisung": "\u00dcberweisung",
+            "ec_karte": "EC-Karte",
+            "paypal": "PayPal",
+            "lastschrift": "Lastschrift"
+          }
+        },
+        "besondere_hinweise": {
+          "identifier": "besondere_hinweise",
+          "label": "Besondere Hinweise",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`)."
+        }
+      }
+    },
+    "schnellanmeldung": {
+      "app_id": "6942d0c04888be3c8861c84e",
+      "name": "Schnellanmeldung",
+      "controls": {
+        "kurs_auswahl": {
+          "identifier": "kurs_auswahl",
+          "label": "Kurs",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "description": "A reference to another LivingApp record from a target lookup app (or `null`).\n\nThe field value will be a valid record URL in the form `https://<hostname>/rest/apps/<app-id>/records/<record-id>` or `null`.",
+          "lookup_app": "https://my.living-apps.de/rest/apps/6942d0b7343e979eb3d183c2"
+        },
+        "teilnehmer_vorname": {
+          "identifier": "teilnehmer_vorname",
+          "label": "Vorname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "teilnehmer_nachname": {
+          "identifier": "teilnehmer_nachname",
+          "label": "Nachname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "teilnehmer_email": {
+          "identifier": "teilnehmer_email",
+          "label": "E-Mail",
+          "type": "string",
+          "subtype": "email",
+          "fulltype": "string/email",
+          "description": "A valid email address (or `null`)."
+        },
+        "teilnehmer_telefon": {
+          "identifier": "teilnehmer_telefon",
+          "label": "Telefonnummer",
+          "type": "string",
+          "subtype": "tel",
+          "fulltype": "string/tel",
+          "description": "A valid telephone number. Might include country prefix and should include area code (or `null`)."
+        },
+        "teilnehmer_geburtsdatum": {
+          "identifier": "teilnehmer_geburtsdatum",
+          "label": "Geburtsdatum",
+          "type": "date",
+          "subtype": "date",
+          "fulltype": "date/date",
+          "description": "A calendar date consisting of year, month and day. (Or `null`/`None`)\n\nThe field value will be a string in the format `<YYYY>-<MM>-<DD>` or `null`.\n\nFor example: `1642-12-25`."
+        },
+        "teilnehmer_strasse": {
+          "identifier": "teilnehmer_strasse",
+          "label": "Stra\u00dfe",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "teilnehmer_hausnummer": {
+          "identifier": "teilnehmer_hausnummer",
+          "label": "Hausnummer",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "teilnehmer_postleitzahl": {
+          "identifier": "teilnehmer_postleitzahl",
+          "label": "Postleitzahl",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "teilnehmer_stadt": {
+          "identifier": "teilnehmer_stadt",
+          "label": "Stadt",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "zahlung_status": {
+          "identifier": "zahlung_status",
+          "label": "Zahlungsstatus",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "description": "One selected option of multiple available options (or `null`).\n\nThe available options are defined in the `lookup_data` attribute of this control's LivingApp.\n\nThe field value will be the key in this `lookup_data` attribute or `null`.",
+          "lookup_data": {
+            "offen": "Offen",
+            "bezahlt": "Bezahlt"
+          }
+        },
+        "zahlung_methode": {
+          "identifier": "zahlung_methode",
+          "label": "Zahlungsmethode",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "description": "One selected option of multiple available options (or `null`).\n\nThe available options are defined in the `lookup_data` attribute of this control's LivingApp.\n\nThe field value will be the key in this `lookup_data` attribute or `null`.",
+          "lookup_data": {
+            "bar": "Bar",
+            "ueberweisung": "\u00dcberweisung",
+            "ec_karte": "EC-Karte",
+            "paypal": "PayPal",
+            "lastschrift": "Lastschrift"
+          }
+        }
+      }
+    }
+  },
+  "metadata": {
+    "apps_list": [
+      "Kurse",
+      "Teilnehmer",
+      "Kursanmeldungen",
+      "Schnellanmeldung"
+    ]
+  }
+}
